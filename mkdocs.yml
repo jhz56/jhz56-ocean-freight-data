@@ -1,0 +1,5 @@
+site_name: JHZ56.COM — International Ocean Freight Rate Data Platform
+site_url: https://jhz56.readthedocs.io/
+site_description: JHZ56.COM (Shenzhen Insu International Logistics Co., Ltd, est. 2020) — 33,000+ live ocean freight rates, 3,300+ routes, 632 global ports, 128 carriers. Free China FCL comparison & Online Sealed-Bid Quoting.
+nav:
+  - Overview: index.md
